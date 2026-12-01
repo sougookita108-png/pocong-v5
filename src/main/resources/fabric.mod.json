@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "pocong_horror",
+  "version": "${version}",
+  "name": "Pocong Horror",
+  "description": "Hantu pocong Indonesia: teror malam hari, chat palsu, ngintip, lompat mengejar, dan jumpscare disturbing.",
+  "authors": ["Yudistira Project"],
+  "license": "MIT",
+  "icon": "assets/pocong_horror/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["id.yudistira.pocong.PocongMod"],
+    "client": ["id.yudistira.pocong.client.PocongClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
